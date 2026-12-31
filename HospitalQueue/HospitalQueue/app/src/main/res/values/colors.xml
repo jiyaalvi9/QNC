@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Main theme -->
+    <color name="teal">#0D766D</color>
+    <color name="screen_bg">#101C1B</color>
+    <color name="card_bg">#1C2B29</color>
+    <color name="input_bg">#263936</color>
+    <color name="border_color">#38514D</color>
+
+    <!-- Text -->
+    <color name="text_main">#F4F7F5</color>
+    <color name="text_muted">#B5C5C0</color>
+
+    <!-- Status colors -->
+    <color name="red_text">#FF7770</color>
+    <color name="amber_text">#FFD166</color>
+    <color name="green_text">#70D69A</color>
+</resources>

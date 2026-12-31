@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:background="@color/card_bg"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/tvNavHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/nav_home"
+        android:textColor="@color/text_muted"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvNavAlerts"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/nav_alerts"
+        android:textColor="@color/text_muted"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvNavAssistant"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/nav_assistant"
+        android:textColor="@color/text_muted"
+        android:textStyle="bold" />
+
+</LinearLayout>

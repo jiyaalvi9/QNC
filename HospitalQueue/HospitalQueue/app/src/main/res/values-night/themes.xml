@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.HospitalQueue"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/teal</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal</item>
+
+        <!-- Surface colors -->
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_main</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">@color/screen_bg</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/screen_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/screen_bg</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Controls -->
+        <item name="colorControlActivated">@color/teal</item>
+
+    </style>
+
+</resources>

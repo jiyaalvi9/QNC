@@ -1,0 +1,19 @@
+# private
+.streamlit/secrets.toml
+pages/hq_*.json
+local.properties
+
+# generated
+__pycache__/
+latest_status.json
+history.csv
+.gradle/
+.idea/
+build/
+
+# datasets and archives
+crowd_fixed/
+QNC_trainntest/
+annotation_train.odgt
+*.zip
+*.apk
